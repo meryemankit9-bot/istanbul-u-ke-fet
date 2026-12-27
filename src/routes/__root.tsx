@@ -49,9 +49,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
-        <h1 className="text-xl font-semibold tracking-tight text-foreground">
-          Sayfa yüklenemedi
-        </h1>
+        <h1 className="text-xl font-semibold tracking-tight text-foreground">Sayfa yüklenemedi</h1>
         <p className="mt-2 text-sm text-muted-foreground">
           Bir şeyler ters gitti. Yeniden deneyebilir ya da ana sayfaya dönebilirsin.
         </p>
@@ -88,12 +86,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "İstanbul'u Keşfet" },
       {
         name: "description",
-        content: "İstanbul'un tarihini, ilçelerini ve lezzetlerini eğlenerek öğren; bilgi yarışmasında kendini dene.",
+        content:
+          "İstanbul'un tarihini, ilçelerini ve lezzetlerini eğlenerek öğren; bilgi yarışmasında kendini dene.",
       },
       { property: "og:title", content: "İstanbul'u Keşfet" },
       {
         property: "og:description",
-        content: "İstanbul'un tarihini, ilçelerini ve lezzetlerini eğlenerek öğren; bilgi yarışmasında kendini dene.",
+        content:
+          "İstanbul'un tarihini, ilçelerini ve lezzetlerini eğlenerek öğren; bilgi yarışmasında kendini dene.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

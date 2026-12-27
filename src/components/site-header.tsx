@@ -131,9 +131,14 @@ export function SiteHeader() {
                 <Menu className="size-5" />
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[85vw] max-w-sm bg-navy-deep text-primary-foreground">
+            <SheetContent
+              side="right"
+              className="w-[85vw] max-w-sm bg-navy-deep text-primary-foreground"
+            >
               <SheetHeader>
-                <SheetTitle className="text-left font-display text-primary-foreground">Menü</SheetTitle>
+                <SheetTitle className="text-left font-display text-primary-foreground">
+                  Menü
+                </SheetTitle>
               </SheetHeader>
               <nav aria-label="Mobil menü" className="flex flex-col gap-1 px-4">
                 {navItems.map((item) => (
